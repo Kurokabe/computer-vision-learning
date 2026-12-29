@@ -10,12 +10,17 @@ Python implementations of the methods taught in [First Principles of Computer Vi
 
 *Objects separated by sequential labeling, with the center and axis of each one.*
 
+![A person, a wrench and a bottle thinned to their skeletons](binary_images/thinning.gif)
+
+*Objects thinned to their skeletons, one layer at a time.*
+
 ## Notebooks
 
 | Lecture | Notebook | Topics | Video |
 |---|---|---|---|
 | Binary Images | [Geometric properties](binary_images/1_geometric_properties.ipynb) | Thresholding, area, center, axis of least second moment, roundedness | [Watch](https://www.youtube.com/watch?v=ZPQiKXqHYrM) |
 | Binary Images | [Segmenting binary images](binary_images/2_segmenting_binary_images.ipynb) | Connected components, region growing, 4-, 8- and 6-connectedness, sequential labeling | [Watch](https://www.youtube.com/watch?v=2ckNxEwF5YU) |
+| Binary Images | [Iterative modification](binary_images/3_iterative_modification.ipynb) | Euler number, neighborhood sets, growing, thinning, skeletons | [Watch](https://www.youtube.com/watch?v=AYzWnCHnfSc) |
 
 ## Running the notebooks
 

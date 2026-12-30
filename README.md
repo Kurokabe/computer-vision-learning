@@ -18,6 +18,10 @@ Python implementations of the methods taught in [First Principles of Computer Vi
 
 *Edges found from the image gradient, colored by orientation.*
 
+![Edges of the same images from the gradient and from the Laplacian](edge_detection/zero_crossings.png)
+
+*Thick edges from the gradient and thin ones from the zero-crossings of the Laplacian.*
+
 ## Notebooks
 
 | Lecture | Notebook | Topics | Video |
@@ -26,6 +30,7 @@ Python implementations of the methods taught in [First Principles of Computer Vi
 | Binary Images | [Segmenting binary images](binary_images/2_segmenting_binary_images.ipynb) | Connected components, region growing, 4-, 8- and 6-connectedness, sequential labeling | [Watch](https://www.youtube.com/watch?v=2ckNxEwF5YU) |
 | Binary Images | [Iterative modification](binary_images/3_iterative_modification.ipynb) | Euler number, neighborhood sets, growing, thinning, skeletons | [Watch](https://www.youtube.com/watch?v=AYzWnCHnfSc) |
 | Edge Detection | [Edge detection using gradients](edge_detection/1_edge_detection_using_gradients.ipynb) | Gradient magnitude and orientation, Roberts, Prewitt and Sobel operators, noise, hysteresis | [Watch](https://www.youtube.com/watch?v=lOEBsQodtEQ) |
+| Edge Detection | [Edge detection using the Laplacian](edge_detection/2_edge_detection_using_laplacian.ipynb) | Second derivatives, zero-crossings, Laplacian of Gaussian, comparison with the gradient | [Watch](https://www.youtube.com/watch?v=uNP6ZwQ3r6A) |
 
 ## Running the notebooks
 

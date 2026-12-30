@@ -14,13 +14,13 @@ Python implementations of the methods taught in [First Principles of Computer Vi
 
 *Objects thinned to their skeletons, one layer at a time.*
 
-![Edges of several objects and of a cat, colored by orientation](edge_detection/edges.png)
-
-*Edges found from the image gradient, colored by orientation.*
-
 ![Edges of the same images from the gradient and from the Laplacian](edge_detection/zero_crossings.png)
 
 *Thick edges from the gradient and thin ones from the zero-crossings of the Laplacian.*
+
+![Thin edges of several objects and of a cat, colored by orientation](edge_detection/canny.png)
+
+*Edges found by the Canny detector, colored by orientation.*
 
 ## Notebooks
 
@@ -31,6 +31,7 @@ Python implementations of the methods taught in [First Principles of Computer Vi
 | Binary Images | [Iterative modification](binary_images/3_iterative_modification.ipynb) | Euler number, neighborhood sets, growing, thinning, skeletons | [Watch](https://www.youtube.com/watch?v=AYzWnCHnfSc) |
 | Edge Detection | [Edge detection using gradients](edge_detection/1_edge_detection_using_gradients.ipynb) | Gradient magnitude and orientation, Roberts, Prewitt and Sobel operators, noise, hysteresis | [Watch](https://www.youtube.com/watch?v=lOEBsQodtEQ) |
 | Edge Detection | [Edge detection using the Laplacian](edge_detection/2_edge_detection_using_laplacian.ipynb) | Second derivatives, zero-crossings, Laplacian of Gaussian, comparison with the gradient | [Watch](https://www.youtube.com/watch?v=uNP6ZwQ3r6A) |
+| Edge Detection | [Canny edge detector](edge_detection/3_canny_edge_detector.ipynb) | Second derivative along the gradient, non-maximum suppression, hysteresis, scale, comparison with OpenCV | [Watch](https://www.youtube.com/watch?v=hUC1uoigH6s) |
 
 ## Running the notebooks
 

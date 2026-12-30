@@ -14,6 +14,10 @@ Python implementations of the methods taught in [First Principles of Computer Vi
 
 *Objects thinned to their skeletons, one layer at a time.*
 
+![Edges of several objects and of a cat, colored by orientation](edge_detection/edges.png)
+
+*Edges found from the image gradient, colored by orientation.*
+
 ## Notebooks
 
 | Lecture | Notebook | Topics | Video |
@@ -21,6 +25,7 @@ Python implementations of the methods taught in [First Principles of Computer Vi
 | Binary Images | [Geometric properties](binary_images/1_geometric_properties.ipynb) | Thresholding, area, center, axis of least second moment, roundedness | [Watch](https://www.youtube.com/watch?v=ZPQiKXqHYrM) |
 | Binary Images | [Segmenting binary images](binary_images/2_segmenting_binary_images.ipynb) | Connected components, region growing, 4-, 8- and 6-connectedness, sequential labeling | [Watch](https://www.youtube.com/watch?v=2ckNxEwF5YU) |
 | Binary Images | [Iterative modification](binary_images/3_iterative_modification.ipynb) | Euler number, neighborhood sets, growing, thinning, skeletons | [Watch](https://www.youtube.com/watch?v=AYzWnCHnfSc) |
+| Edge Detection | [Edge detection using gradients](edge_detection/1_edge_detection_using_gradients.ipynb) | Gradient magnitude and orientation, Roberts, Prewitt and Sobel operators, noise, hysteresis | [Watch](https://www.youtube.com/watch?v=lOEBsQodtEQ) |
 
 ## Running the notebooks
 
@@ -34,4 +39,4 @@ Then open a notebook in VS Code and select the `.venv` environment as its kernel
 
 ## Credits
 
-The methods and example images come from Shree Nayar's lectures and [monographs](https://fpcv.cs.columbia.edu/Monographs).
+The methods and most of the example images come from Shree Nayar's lectures and [monographs](https://fpcv.cs.columbia.edu/Monographs).

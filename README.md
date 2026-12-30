@@ -22,6 +22,10 @@ Python implementations of the methods taught in [First Principles of Computer Vi
 
 *Edges found by the Canny detector, colored by orientation.*
 
+![A circuit board, its corner response and its corners](edge_detection/corners.png)
+
+*Corners of a circuit board found by the Harris detector.*
+
 ## Notebooks
 
 | Lecture | Notebook | Topics | Video |
@@ -32,6 +36,7 @@ Python implementations of the methods taught in [First Principles of Computer Vi
 | Edge Detection | [Edge detection using gradients](edge_detection/1_edge_detection_using_gradients.ipynb) | Gradient magnitude and orientation, Roberts, Prewitt and Sobel operators, noise, hysteresis | [Watch](https://www.youtube.com/watch?v=lOEBsQodtEQ) |
 | Edge Detection | [Edge detection using the Laplacian](edge_detection/2_edge_detection_using_laplacian.ipynb) | Second derivatives, zero-crossings, Laplacian of Gaussian, comparison with the gradient | [Watch](https://www.youtube.com/watch?v=uNP6ZwQ3r6A) |
 | Edge Detection | [Canny edge detector](edge_detection/3_canny_edge_detector.ipynb) | Second derivative along the gradient, non-maximum suppression, hysteresis, scale, comparison with OpenCV | [Watch](https://www.youtube.com/watch?v=hUC1uoigH6s) |
+| Edge Detection | [Corner detection](edge_detection/4_corner_detection.ipynb) | Harris detector, second moments of the gradients, non-maximal suppression, rotation, comparison with OpenCV | [Watch](https://www.youtube.com/watch?v=Z_HwkG90Yvw) |
 
 ## Running the notebooks
 

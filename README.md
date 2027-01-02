@@ -1,6 +1,6 @@
 # Computer vision from first principles
 
-Python implementations of the methods taught in [First Principles of Computer Vision](https://fpcv.cs.columbia.edu/), the lecture series by Shree Nayar (Columbia University). Each notebook follows one video, with the main steps of the math next to the code.
+Python implementations of the methods taught in [First Principles of Computer Vision](https://fpcv.cs.columbia.edu/), the lecture series by Shree Nayar (Columbia University). Each notebook follows one video, with the main steps of the math next to the code. The binary images notebooks use NumPy and the later ones PyTorch, with OpenCV to check the results.
 
 ![Orientation and roundedness of a wrench, a bottle and a ball](binary_images/results.png)
 
@@ -38,6 +38,10 @@ Python implementations of the methods taught in [First Principles of Computer Vi
 | Edge Detection | [Canny edge detector](edge_detection/3_canny_edge_detector.ipynb) | Second derivative along the gradient, non-maximum suppression, hysteresis, scale, comparison with OpenCV | [Watch](https://www.youtube.com/watch?v=hUC1uoigH6s) |
 | Edge Detection | [Corner detection](edge_detection/4_corner_detection.ipynb) | Harris detector, second moments of the gradients, non-maximal suppression, rotation, comparison with OpenCV | [Watch](https://www.youtube.com/watch?v=Z_HwkG90Yvw) |
 
+## Shared code
+
+A method is written out in the notebook that introduces it. If later notebooks need it, they import it from the `fpcv` package in [src/fpcv](src/fpcv). A test checks that the code in the notebooks and in the package is the same.
+
 ## Running the notebooks
 
 The project uses [uv](https://docs.astral.sh/uv/):
@@ -46,7 +50,7 @@ The project uses [uv](https://docs.astral.sh/uv/):
 uv sync
 ```
 
-Then open a notebook in VS Code and select the `.venv` environment as its kernel.
+This also installs the `fpcv` package and the CPU version of PyTorch. Then open a notebook in VS Code and select the `.venv` environment as its kernel. The tests run with `uv run pytest`.
 
 ## Credits
 
